@@ -1,0 +1,29 @@
+[33mcommit 729356254a63911e796a00db0187f99451cba0e8[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;32mdevelop[m[33m)[m
+Author: Svitlana Datsko <svitlana080971@gmail.com>
+Date:   Tue Jan 13 13:32:38 2026 +0100
+
+    editing the file develop_test.txt, indexing changes
+
+[33mcommit ca300aed25d5a3f2f825420e8212bcdf111c160f[m
+Author: Svitlana Datsko <svitlana080971@gmail.com>
+Date:   Tue Jan 13 13:30:28 2026 +0100
+
+    creating a file develop_test.txt, indexing changes
+
+[33mcommit 9e197e8436f75797a1a315541ca164ee43f3654e[m
+Author: Svitlana Datsko <svitlana080971@gmail.com>
+Date:   Tue Jan 13 13:28:15 2026 +0100
+
+    creating the file main_test.txt
+
+[33mcommit cb7ff5f22d79ab4d1b3b448d46bc0b8a913d646e[m
+Author: Svitlana Datsko <svitlana080971@gmail.com>
+Date:   Tue Jan 13 13:25:46 2026 +0100
+
+    creating, editing the text_ignore.txt file, indexing changes
+
+[33mcommit 8b0e9508420494e81a8d670963127430f88ddd92[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: svitlana080971-png <svitlana080971@gmail.com>
+Date:   Sat Jan 3 20:36:21 2026 +0100
+
+    Initial commit
